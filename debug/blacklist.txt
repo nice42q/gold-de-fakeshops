@@ -9,18 +9,19 @@
 # [SYSTEM]  Initializing fetch and parse process...
 # [INFO]    Connecting to target URL: https://www.gold.de/fakeshop-blacklist/
 # [SUCCESS] Located target domain container (div.h250scroll).
-# [INFO]    Discovered 481 raw list items to parse.
+# [INFO]    Discovered 482 raw list items to parse.
 # [INFO]    Domain validation and normalization complete.
-# [STATS]   Total entries parsed:     481
+# [STATS]   Total entries parsed:     482
 # [STATS]   Invalid lines filtered:   1
-# [STATS]   Duplicate lines removed:  31
+# [STATS]   Duplicate lines removed:  32
 # [STATS]   Valid, unique domains:    451
 # [SYSTEM]  Writing enhanced debug report to debug/blacklist.txt...
 #
 # ------------------------------------------------------------------------------
-# REMOVED DUPLICATE ENTRIES (31)
+# REMOVED DUPLICATE ENTRIES (32)
 # These domains were present multiple times within the source HTML list.
 # ------------------------------------------------------------------------------
+berggoldonline.de
 edelmetall-bestellung.de
 edelmetall-lieferant.de
 feingold-scheideanstalt.de
