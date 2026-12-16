@@ -51,6 +51,7 @@
 0.0.0.0 edelmetall-experte.com
 0.0.0.0 edelmetall-lieferant.de
 0.0.0.0 edelmetalle-esg.com
+0.0.0.0 edelmetalle-mond.de
 0.0.0.0 edelmetalle-web.de
 0.0.0.0 edelmetallshop24.com
 0.0.0.0 edelrhein-metalle.de

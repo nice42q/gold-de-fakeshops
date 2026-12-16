@@ -2,11 +2,11 @@
 # Pi-hole DNS Blocklist: GOLD.DE Fakeshops
 # Source: https://www.gold.de/fakeshop-blacklist/
 # Pi-hole Source: https://github.com/nice42q/gold-de-fakeshops
-# Last update: 2026-11-16 22:18:41 UTC
+# Last update: 2026-12-16 08:42:21 UTC
 #
 # --- Analysis statistics for this update ---
-# Total valid domains:       451
-# Duplicate entries removed: 31
+# Total valid domains:       452
+# Duplicate entries removed: 32
 # Invalid lines filtered:    1
 # -------------------------------------------
 #
@@ -62,6 +62,7 @@
 ||edelmetall-experte.com^
 ||edelmetall-lieferant.de^
 ||edelmetalle-esg.com^
+||edelmetalle-mond.de^
 ||edelmetalle-web.de^
 ||edelmetallshop24.com^
 ||edelrhein-metalle.de^
