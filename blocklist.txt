@@ -2,10 +2,10 @@
 # Pi-hole DNS Blocklist: GOLD.DE Fakeshops
 # Source: https://www.gold.de/fakeshop-blacklist/
 # Pi-hole Source: https://github.com/nice42q/gold-de-fakeshops
-# Last update: 2026-12-16 08:42:21 UTC
+# Last update: 2026-12-18 13:00:51 UTC
 #
 # --- Analysis statistics for this update ---
-# Total valid domains:       452
+# Total valid domains:       453
 # Duplicate entries removed: 32
 # Invalid lines filtered:    1
 # -------------------------------------------
@@ -399,6 +399,7 @@
 ||goldsouk.de^
 ||goldspeedy.de^
 ||goldundblech.de^
+||goldverkauf-edel.de^
 ||heraeus-goldhandel.de^
 ||heubach-gold.de^
 ||hier-kauf-ich-gold.de^

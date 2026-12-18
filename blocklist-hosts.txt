@@ -388,6 +388,7 @@
 0.0.0.0 goldsouk.de
 0.0.0.0 goldspeedy.de
 0.0.0.0 goldundblech.de
+0.0.0.0 goldverkauf-edel.de
 0.0.0.0 heraeus-goldhandel.de
 0.0.0.0 heubach-gold.de
 0.0.0.0 hier-kauf-ich-gold.de
